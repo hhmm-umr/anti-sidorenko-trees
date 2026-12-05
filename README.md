@@ -1,5 +1,7 @@
 # Tournament Anti-Sidorenko Trees in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24852994.svg)](https://doi.org/10.5281/zenodo.24852994)
+
 A self-contained, **zero-`sorry`**, **zero-`native_decide`** Lean 4 (`v4.36.0` + Mathlib `v4.36.0`) formalization library for **Tournament Anti-Sidorenko (TAS) Trees and Digraphs** — comprising **17 Lean files (16,288 LOC)** that unify the major 2024–2026 results on TAS orientations of trees with new theorems resolving **all 4-spiders**, **all `k`-spiders with `≤ 4` odd-multiplicity leg lengths**, **the smallest all-distinct 5-spider `(1, 2, 3, 4, 5)`**, **an infinite 5-parameter mod-4 family of 5-spiders**, **the complete 10/10 mod-4 path center-half theorem**, and **measurable tournamenton limit equivalences**.
 
 Every headline theorem (46 audited declarations across all 15 library modules) is checked in [`TasTrees/Audit.lean`](TasTrees/Audit.lean) and depends **only** on Lean's three standard axioms:
